@@ -92,6 +92,23 @@ Permet à un administrateur de se connecter.
 
 ------
 
+**Condition** : Trop de tentatives qui ont échoués d'affilés
+
+**Code** : `400`
+
+**Contenu** :
+
+```json
+{
+    "error": true,
+    "message": "Trop de tentatives réessayer plus tard."
+}
+```
+
+------
+
+
+
 ## Explication
 
 Après la vérification des données, on compare le hash du mot de passe envoyé avec celui présent dans la base de données et si ces derniers correspond alors on génère un token avec jwt (créer avec une clé différente des utilisateurs) que l'on retourne à l'utilisateur.
