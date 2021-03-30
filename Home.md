@@ -31,3 +31,21 @@
 * [Modifier un produit](modiferProduit) : `PUT /admin/editProduct`
 * [Supprimer une facture](supprimerFacture) : `DELETE /admin/deleteBill`
 
+
+
+## Partie Utilisateur
+
+### Authentification
+
+* [Ajout d'un User](AjoutUser) : `POST /application/register`
+* [Ajout d'un User par Google](AjoutGoogle) : `POST /application/registergoogle`
+* [Ajout d'un User par Facebook](AjoutFacebook) : `POST /application/registerfacebook`
+* [Authentification](Authentification) : `POST /application/login`
+* [Déconnexion (Admin)](Déconnexion) : `DELETE /application/logout`
+* [Verification d'email](EmailCheck) : `POST /application/emailcheck`
+* [Modifier mot de passe](ModifierMotDePasse) : `PUT /application/changePassword`
+* [Mot de passe oublié](MotDePasseOublie) : `POST /application/forgotPassword`
+
+### Posts
+
+* [Ajout d'un post](AjoutPost) : `POST /application/addpost`

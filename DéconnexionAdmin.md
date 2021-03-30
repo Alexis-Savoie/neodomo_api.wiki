@@ -46,4 +46,4 @@ Permet à un administrateur de se déconnecter.
 
 ## Explication
 
-Supprime le contenu du champ "token" du document admin
+Supprime le contenu du champ "token" du document user

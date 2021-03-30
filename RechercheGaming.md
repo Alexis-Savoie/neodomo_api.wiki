@@ -21,8 +21,8 @@ Ces évènements se déclenche lorsque un utilisateur débloque une récompense 
 ```json
 {
     "emailWinner": "[string]",
-    "createdAtMin": "[date]",
-    "createdAtMax": "[date]",
+    "createdAtFrom": "[date]",
+    "createdAtAt": "[date]",
     "levelGet": "[number]"
 }
 ```
@@ -32,8 +32,8 @@ Ces évènements se déclenche lorsque un utilisateur débloque une récompense 
 ```json
 {
     "emailWinner": "eleve.gentil@outlook.com",
-    "createdAtMin": "2021-01-01T00:00:00Z",
-    "createdAtMax": "2021-03-01T00:00:00Z",
+    "createdAtFrom": "2021-01-01T00:00:00Z",
+    "createdAtAt": "2021-03-01T00:00:00Z",
     "levelGet": "10"
 }
 ```
