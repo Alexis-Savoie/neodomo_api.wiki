@@ -1,0 +1,33 @@
+# API REST Neo Domo
+
+## Partie Administrateur
+
+### Authentification
+
+* [Authentification (Admin)](AuthentificationAdmin) : `POST /admin/login`
+* [Déconnexion (Admin)](DéconnexionAdmin) : `DELETE /admin/logout`
+* [Modifier mot de passe (Admin)](modifierMotDePasseAdmin) : `PUT /admin/changePassword`
+* [Mot de passe oublié (Admin)](motDePasseOublieAdmin) : `POST /admin/forgotPassword`
+* [Ajout d'un administrateur](AjoutAdministrateur) : `POST /admin/createAdmin`
+
+### Récupération de données
+
+* [Rechercher post](RecherchePost) : `POST /admin/searchPost`
+* [Rechercher commentaire](RechercheCommentaire) : `POST /admin/searchComment`
+* [Rechercher message privé](RechercheMessage) : `POST /admin/searchMessage`
+* [Rechercher utilisateur](RechercheUtilisateur) : `POST /admin/searchUser`
+* [Rechercher produit](RechercheProduit) : `POST /admin/searchProduct`
+* [Rechercher facture](RechercheFacture) : `POST /admin/searchBill`
+* [Rechercher évènements gamification](RechercheGaming) : `POST /admin/searchGaming`
+
+### Modification de données
+
+* [Bloquer un utilisateur](bloquerUtilisateur) : `PUT /admin/blockUser`
+* [Modifier un utilisateur (Admin)](modifierUtilisateurAdmin) : `PUT /admin/editUser`
+* [Supprimer un post (Admin)](supprimerPostAdmin) : `DELETE /admin/deletePost`
+* [Supprimer un commentaire](supprimerCommentaire) : `DELETE /admin/deleteComment`
+* [Supprimer un message privé](supprimerMessage) : `DELETE /admin/deleteMessage`
+* [Ajouter un produit](ajouterProduit) : `POST /admin/addProduct`
+* [Modifier un produit](modiferProduit) : `PUT /admin/editProduct`
+* [Supprimer une facture](supprimerFacture) : `DELETE /admin/deleteBill`
+
