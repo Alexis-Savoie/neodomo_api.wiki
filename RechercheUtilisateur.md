@@ -19,8 +19,8 @@ Permet de rechercher des utilisateurs selon certains critères.
 ```json
 {
     "emailUser": "[string]",
-    "firstNameUser": "[string]",
-    "lastNameUser": "[string]",
+    "firstname": "[string]",
+    "lastname": "[string]",
     "accountType": "[(eleve, staff, association)]",
     "status": "[string]",
     "isBlocked": "[boolean]",
@@ -35,7 +35,7 @@ Permet de rechercher des utilisateurs selon certains critères.
 
 ```json
 {
-    "lastNameUser": "Michel",
+    "lastname": "Michel",
     "accountType": "eleve",
     "status": "CDA",
     "isBlocked": "false",
@@ -61,9 +61,9 @@ Permet de rechercher des utilisateurs selon certains critères.
     "users": {
         "emailUser": "XXX",
         "username": "XXX",
-        "firstnameUser": "XXX",
-        "lastnameUser": "XXX",
-        "genderUser": "XXX",
+        "firstname": "XXX",
+        "lastname": "XXX",
+        "gender": "XXX",
         "passwordUser": "XXX",
         "temporaryPasswordUser": "XXX",
         "tokenUser": "XXX",

@@ -26,11 +26,11 @@ Permet de modifier les données d'un utilisateur.
 
 ```json
 {
-    "firstNameUser": "[(string entre 2 et 20 lettres)]",
-    "lastNameUser": "[(string entre 2 et 20 lettres)]",
+    "firstname": "[(string entre 2 et 20 lettres)]",
+    "lastname": "[(string entre 2 et 20 lettres)]",
     "username": "[(string entre 2 et 20 caractères)]",
     "passwordUser": "[(string entre 8 et 50 caractères)]",
-    "genderUser": "[(Homme, Femme, Autre)]",
+    "gender": "[(Homme, Femme, Autre)]",
     "accountType": "[(eleve, staff, association)]",
     "status": "[string de moins de 51 caractères]"
 }
@@ -41,10 +41,10 @@ Permet de modifier les données d'un utilisateur.
 ```json
 {
     "email": "adresse.email@gmail.com",
-    "lastNameUser": "Michel",
+    "lastname": "Michel",
     "username": "michel0485",
     "passwordUser": "M0t2P@5550l12",
-    "genderUser": "Homme",
+    "gender": "Homme",
     "accountType": "eleve",
 }
 ```
