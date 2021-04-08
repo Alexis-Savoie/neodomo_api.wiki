@@ -18,7 +18,7 @@ Pour supprimer un produit existant.
 
 ```json
 {
-    "idProduct": "[[(string id d'une facture existant)]]"
+    "idProduct": "[[(string id d'un produit existant)]]"
 }
 ```
 
