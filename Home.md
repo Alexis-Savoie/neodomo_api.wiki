@@ -29,6 +29,7 @@
 * [Supprimer un message privé](supprimerMessage) : `DELETE /admin/deleteMessage`
 * [Ajouter un produit](ajouterProduit) : `POST /admin/addProduct`
 * [Modifier un produit](modiferProduit) : `PUT /admin/editProduct`
+* [Supprimer un produit](supprimerProduit) : `DELETE /admin/deleteProduct`
 * [Supprimer une facture](supprimerFacture) : `DELETE /admin/deleteBill`
 
 
