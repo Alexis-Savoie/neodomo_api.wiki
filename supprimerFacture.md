@@ -26,7 +26,7 @@ Pour supprimer une facture existant.
 
 ```json
 {
-    "idPost": "507f1f77bcf86cd799439011"
+    "idBill": "507f1f77bcf86cd799439011"
 }
 ```
 
