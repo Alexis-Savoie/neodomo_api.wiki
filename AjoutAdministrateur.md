@@ -49,7 +49,7 @@ Permet de créer un nouveau administrateur.
 
 **Condition** : La syntaxe de l'email est invalide.
 
-**Code** : `409`
+**Code** : `403`
 
 **Contenu** :
 
