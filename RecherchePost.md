@@ -109,21 +109,6 @@ Permet de rechercher des post selon certains critères.
 
 ------
 
-**Condition** : L'une des données envoyés dans la requête est invalide.
-
-**Code** : `403`
-
-**Contenu** :
-
-```json
-{
-    "error": true,
-    "message": "Une ou plusieurs données est invalide"
-}
-```
-
-------
-
 ## Explication
 
 Après la vérification des données, on effectue un find avec mongoose qui prend un argument un objet composé des données envoyés et en renvoie le résultat à l'administrateur.
