@@ -36,8 +36,8 @@ Permet de rechercher des factures selon certains critères.
     "emailBuyer": "eleve.gentil@outlook.com",
     "priceMin": "5.0",
     "priceMax": "30.0",
-    "dateBillMin": "2021-01-01T00:00:00Z",
-    "dateBillMax": "2021-01-03T00:00:00Z",
+    "createdAtFrom": "2021-01-01T00:00:00Z",
+    "createdAtAt": "2021-01-03T00:00:00Z",
     "idProduct": "507f1f77bcf86cd799439011"
 }
 ```
