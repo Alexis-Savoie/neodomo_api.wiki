@@ -22,8 +22,8 @@ Permet de rechercher des factures selon certains critères.
     "emailBuyer": "[string]",
     "priceMin": "[number int]",
     "priceMax": "[number int]",
-    "dateBillMin": "[date]",
-    "dateBillMax": "[date]",
+    "createdAtFrom": "[date]",
+    "createdAtAt": "[date]",
     "idProduct": "[string]"
 }
 ```
