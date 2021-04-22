@@ -61,7 +61,7 @@ Permet de rechercher des factures selon certains critères.
         "description": "XXX",
         "price": "XXX",
         "paymentMethod": "XXX",
-        "dateBill": "YYYY-MM-DDTHH:MM:SSZ",
+        "createdAt": "YYYY-MM-DDTHH:MM:SSZ",
         "idProduct": "XXX"
     }
 }
