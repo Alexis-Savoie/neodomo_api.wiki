@@ -24,9 +24,6 @@ Permet de rechercher des produits selon certains critères.
     "priceMax": "[number int]",
     "availableStockMin": "[number int]",
     "availableStockMax": "[number int]",
-    "nbSellMin": "[number int]",
-    "nbSellMax": "[number int]",
-    "buyedBy": "[string]"
 }
 ```
 
