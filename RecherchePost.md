@@ -18,6 +18,7 @@ Permet de rechercher des post selon certains critères.
 
 ```json
 {
+    "idPost": "[string]",
     "emailPublisher": "[string]",
     "textContent": "[string]",
     "createdAtFrom": "[date]",
