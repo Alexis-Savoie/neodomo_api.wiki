@@ -18,7 +18,8 @@ Permet de rechercher des factures selon certains critères.
 
 ```json
 {
-    "numberBill": "[number int]",
+    "idBill": "[string]",    
+    "numberBill": "int]",
     "emailBuyer": "[string]",
     "priceMin": "[number int]",
     "priceMax": "[number int]",
