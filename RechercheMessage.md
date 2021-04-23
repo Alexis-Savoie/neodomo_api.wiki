@@ -18,6 +18,7 @@ Permet de rechercher des messages privés selon certains critères.
 
 ```json
 {
+    "idMessage": "[string]",    
     "emailSender": "[string]",
     "emailReceiver": "[string]",
     "textContent": "[string]",
