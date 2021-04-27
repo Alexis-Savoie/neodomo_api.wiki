@@ -18,6 +18,7 @@
 * [Rechercher utilisateur](RechercheUtilisateur) : `POST /admin/searchUser`
 * [Rechercher produit](RechercheProduit) : `POST /admin/searchProduct`
 * [Rechercher facture](RechercheFacture) : `POST /admin/searchBill`
+* [Rechercher achat](RechercheAchat) : `POST /admin/searchPurchase`
 * [Rechercher évènements gamification](RechercheGaming) : `POST /admin/searchGaming`
 
 ### Modification de données
