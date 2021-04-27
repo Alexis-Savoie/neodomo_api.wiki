@@ -53,7 +53,7 @@ Permet de rechercher des achats selon certains critères.
         "emailBuyer": "XXX",
         "quantity": "XXX",
         "price": "XXX",
-        "idProduct": "XXX"
+        "idProduct": "XXX",
         "paymentMethod": "XXX",
         "createdAt": "YYYY-MM-DDTHH:MM:SSZ",
         "updatedAt": "YYYY-MM-DDTHH:MM:SSZ"
